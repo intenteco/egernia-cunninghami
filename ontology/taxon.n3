@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/egernia-cunninghami> a eco:HerpetofaunaSpecimen ;
+    dct:title "Cunningham's skink" ;
+    dwc:scientificName "Egernia cunninghami" ;
+    dwc:vernacularName "Cunningham's skink" ;
+    dwc:order "Squamata" ;
+    dwc:family "Scincidae" ;
+    eco:bodyPlan "lizard" ;
+    eco:bodyLengthM "0.35"^^xsd:decimal ;
+    eco:adultMassKg "0.25"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:buoyancySpecificGravity "1.06"^^xsd:decimal ;
+    eco:safeDistanceM "6.0"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/egernia-cunninghami#socket_ground_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/egernia-cunninghami#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/egernia-cunninghami#socket_jaw_or_gill> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/egernia-cunninghami#socket_inspect> .
