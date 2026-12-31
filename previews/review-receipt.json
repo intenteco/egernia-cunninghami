@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 224768,
-    "path": "\\\\?\\C:\\github\\eco-intent\\egernia-cunninghami\\dist\\egernia-cunninghami.10d",
+    "path": "\\/?/<workspace>/eco-intent/egernia-cunninghami/dist/egernia-cunninghami.10d",
     "sha256": "2c60fc9e9706c4fdea1ccee7e53a9a3903e99f1a6dadac96ba35f8393b3a38f2"
   },
   "textures": {
