@@ -19,7 +19,7 @@
       0.043914999812841415,
       0.037929996848106384
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 28,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 13860,
     "vertex_count": 7040,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 224768,
-    "path": "\\/?/<workspace>/eco-intent/egernia-cunninghami/dist/egernia-cunninghami.10d",
-    "sha256": "2c60fc9e9706c4fdea1ccee7e53a9a3903e99f1a6dadac96ba35f8393b3a38f2"
+    "bytes": 2051200,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\egernia-cunninghami\\subd\\export\\egernia-cunninghami-pbr.10d",
+    "sha256": "6ca1e8323a7a0de590e693f74bcccda54b5137ea5ec82a531366c7c2a76e2921"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 121359,
+      "bytes": 4772203,
       "camera_distance_applied": 0.602784276008606,
       "camera_distance_requested": 0.602784276008606,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "13782a5f5ad68dab0210b1359ff46f53c0895a4ca0f4eeecb544c8c94de9a079",
+      "sha256": "364fa43f51e0eb1fee8e58ad4ddd4861536f9b190b321cdc10335b8e1349950f",
       "width": 2048
     },
     {
-      "bytes": 133262,
+      "bytes": 4769544,
       "camera_distance_applied": 0.602784276008606,
       "camera_distance_requested": 0.602784276008606,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "25839fc1cb9d01f7d5e1ceeda53155dadccd5de0df6111de2d59e67b2f1bb8f9",
+      "sha256": "8f500d1f0751b2d23eac7af181f1896a8ce9f04f9c56c3ea74c9d708cda3dc12",
       "width": 2048
     },
     {
-      "bytes": 115683,
+      "bytes": 4743365,
       "camera_distance_applied": 0.602784276008606,
       "camera_distance_requested": 0.602784276008606,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "a4b4c0e1ed21d3427fbb1c74eedaba252cb59a623ff3ac162d2d8c09f05024c4",
+      "sha256": "44cb46ee8fd408f5fb7e3267c2699d8848ca1d20d3c738bc0b92b51f59598e27",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-24",
-  "slug": "egernia-cunninghami",
-  "inspected_by_generator": false
+  ]
 }
