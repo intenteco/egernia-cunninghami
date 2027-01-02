@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 2057344,
-    "path": "\\\\?\\C:\\github\\eco-intent\\egernia-cunninghami\\dist\\egernia-cunninghami-pbr.10d",
+    "path": "egernia-cunninghami/dist/egernia-cunninghami-pbr.10d",
     "sha256": "54b596525c2555fb3ee6a4d29fb96e91959b15cc087c0fd8465ee9e9f1cfdf46"
   },
   "textures": {
     "asset_key": "outputs/egernia-cunninghami-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\egernia-cunninghami\\dist\\egernia-cunninghami.hmc",
+    "hmc_path": "egernia-cunninghami/dist/egernia-cunninghami.hmc",
     "hmc_sha256": "0743db79f636d9655aa6845d2051139d81e02926cdbad2c3ff21cce7eb603afc",
     "requested": 0,
     "resident": 0
